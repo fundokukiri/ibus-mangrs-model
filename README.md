@@ -30,6 +30,32 @@ Engine cũng nhận `MANGRS_MODEL_PATH=/đường/dẫn/model.bin`. Nhiều bả
 Sau khi đặt file, chạy `ibus restart` (hoặc đổi một mục bất kỳ trong cửa sổ cài đặt để cấu hình
 nạp lại).
 
+## Nguồn dữ liệu và giấy phép
+
+Model được đếm từ bảy bộ văn bản dưới đây, tổng khoảng 2,5 GB, dựng bằng script huấn luyện
+`ngram-mangrs.py` (đếm n-gram 3 bậc, cắt tỉa theo tỉ lệ đếm/backoff, ngưỡng 100 MB):
+
+| Nguồn | Nội dung | Lấy từ |
+| :--- | :--- | :--- |
+| `vie_mixed_2014_1M` | tiếng Việt hỗn hợp | Leipzig Corpora Collection |
+| `vie_news_2020_1M` | tin tức tiếng Việt | Leipzig Corpora Collection |
+| `eng_web_2014_1M` | tiếng Anh, văn bản web | Leipzig Corpora Collection |
+| `eng_news_2015_1M` | tin tức tiếng Anh | Leipzig Corpora Collection |
+| `eng_news_2020_1M` | tin tức tiếng Anh | Leipzig Corpora Collection |
+| `eng_wikipedia_2016_1M` | Wikipedia tiếng Anh rút gọn | Leipzig Corpora Collection |
+| `viwiki-latest-pages-articles` | toàn bộ Wikipedia tiếng Việt | dumps.wikimedia.org |
+
+Sáu bộ Leipzig tải từ `downloads.wortschatz-leipzig.de/corpora/`, bản dump Wikipedia từ
+`dumps.wikimedia.org/viwiki/`.
+
+**Ghi công.** Văn bản Wikipedia dùng theo giấy phép CC BY-SA 4.0, cần giữ phần ghi công
+Wikipedia khi phát hành lại. Mỗi bộ của Leipzig Corpora Collection có trang giấy phép riêng
+(phần lớn là CC BY 4.0); phải đọc đúng trang của từng bộ và ghi lại ở đây trước khi dựng và
+phát hành một bản model mới.
+
+Bảng n-gram trong repo này là dữ liệu phái sinh từ các nguồn trên, phát hành kèm bộ gõ theo
+GPL-3.0-or-later; giấy phép của văn bản gốc vẫn ràng buộc phần dữ liệu đó.
+
 ## Ghi chú
 
 Model là dữ liệu nhị phân, không kèm mã nguồn. Bộ gõ vẫn chạy khi thiếu model — chỉ mất phần
