@@ -48,10 +48,21 @@ Model được đếm từ bảy bộ văn bản dưới đây, tổng khoảng 
 Sáu bộ Leipzig tải từ `downloads.wortschatz-leipzig.de/corpora/`, bản dump Wikipedia từ
 `dumps.wikimedia.org/viwiki/`.
 
-**Ghi công.** Văn bản Wikipedia dùng theo giấy phép CC BY-SA 4.0, cần giữ phần ghi công
-Wikipedia khi phát hành lại. Mỗi bộ của Leipzig Corpora Collection có trang giấy phép riêng
-(phần lớn là CC BY 4.0); phải đọc đúng trang của từng bộ và ghi lại ở đây trước khi dựng và
-phát hành một bản model mới.
+**Giấy phép.** Sáu bộ Leipzig là CC BY 4.0, theo đúng câu trong điều khoản sử dụng của dự án:
+"The text corpora offered for download are made available under the Creative Commons licence
+CC BY" (wortschatz-leipzig.de/en/usage). Văn bản Wikipedia là CC BY-SA 4.0.
+
+**Ghi công.** Khi phát hành lại, giữ hai dòng ghi công sau:
+
+    Leipzig Corpora Collection, Universität Leipzig (CC BY 4.0)
+    Wikipedia tiếng Việt, Wikimedia Foundation (CC BY-SA 4.0)
+
+Nếu công bố kết quả đo đạc dựa trên các bộ này, dẫn thêm: D. Goldhahn, T. Eckart, U. Quasthoff
+(2012), Building Large Monolingual Dictionaries at the Leipzig Corpora Collection, LREC'12.
+
+Một chỗ dễ nhầm: trang licences của kho Wortschatz ghi mặc định các tài nguyên trong kho là
+CC BY-NC. Câu đó không áp cho các bộ văn bản tải về, vì điều khoản sử dụng ở trên nói rõ chúng
+là CC BY; ngoại lệ được ghi riêng ở trang mô tả từng tài nguyên.
 
 Bảng n-gram trong repo này là dữ liệu phái sinh từ các nguồn trên, phát hành kèm bộ gõ theo
 GPL-3.0-or-later; giấy phép của văn bản gốc vẫn ràng buộc phần dữ liệu đó.
